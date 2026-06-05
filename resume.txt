@@ -1,0 +1,57 @@
+Mikee Shattuck
+Senior Media Buyer | Full-Stack AI Systems Architect | Founder, Mikee AI
+Winter Garden, Florida | mikee@mikee.ai | 503-784-0228
+linkedin.com/in/mikee-shattuck | github.com/mikee-ai
+
+PROFESSIONAL SUMMARY
+Senior media buyer and full-stack AI consultant with 14+ years scaling paid acquisition for B2B and B2C brands. Managed multi-channel ad budgets exceeding $50M annually across Google, Meta, YouTube, and LinkedIn — owning end-to-end funnels from audience research and ad creative through landing pages, tracking, CRM nurture, and CRO. Now founder of Mikee AI, deploying LLM-powered AI employees, RAG systems, and multi-agent automations using n8n, OpenAI, Claude, Vapi, and ElevenLabs to replace repetitive operational work for SMB and enterprise clients.
+
+CORE SKILLS
+- Media Buying: Google Ads, Meta Ads, YouTube, LinkedIn, programmatic display; multi-channel budgets up to $50M+ annually
+- Funnel Architecture: End-to-end builds — audience research, ad creative, landing pages, conversion tracking, CRM nurture, retargeting, A/B testing, CRO
+- AI / Automation: OpenAI, Claude, RAG, embeddings, vector search, LangChain, multi-agent systems, n8n, Vapi, ElevenLabs
+- Full-Stack Development: Python, JavaScript, TypeScript, FastAPI, Node.js, React, Next.js
+- Cloud / DevOps: AWS, Azure, GCP, Docker, Kubernetes, CI/CD, GitHub Actions, self-hosted VPS
+- Data / Integrations: PostgreSQL, MongoDB, Redis, REST, GraphQL, webhooks, Zapier/Make
+
+PROFESSIONAL EXPERIENCE
+
+Founder — Mikee AI (Jan 2023 – Present, Self-Employed)
+- Build and deploy AI employees that handle real operational work — lead follow-up, CRM updates, content creation, appointment booking, customer communication — for SMB and enterprise clients.
+- Architect end-to-end automations using n8n, OpenAI, Claude, Vapi, and ElevenLabs, plugged directly into client business systems and trained on their data.
+- Replace repetitive task workloads with intelligent, 24/7 systems combining LLMs, RAG, and multi-agent orchestration with conversion-focused funnel design.
+
+Senior Media Buyer / B2B Growth Marketer — Bio Biz Bash, Bio Boardroom, Coverage Connection (Jan 2024 – Jan 2025, Remote)
+- Developed and executed high-level marketing strategies driving business growth, brand positioning, and competitive differentiation across three B2B brands.
+- Oversaw paid media, SEO, content marketing, and data-driven advertising to maximize ROI and revenue.
+- Led cross-functional teams building scalable acquisition and retention programs for B2B and B2C markets.
+
+Senior Media Buyer — Chevalier Advertising, Inc. (Jun 2020 – Apr 2024, Remote)
+- Managed multi-channel ad budgets exceeding $50M annually across Google, Meta, YouTube, and LinkedIn.
+- Spearheaded demand generation, lead nurturing, and conversion optimization strategies that drove record-breaking revenue growth.
+- Built and optimized data-driven marketing funnels, improving customer lifetime value (LTV) and lowering customer acquisition cost (CAC).
+
+Senior Media Buyer — Hoplite Armor LLC (Jan 2023 – Jan 2024)
+Senior Media Buyer — Pnuma Outdoors (Jan 2021 – Jan 2022)
+
+Growth Consultant & Senior Media Buyer — Mikee Shattuck (Jan 2011 – Jan 2020, Portland, OR / Remote)
+- Developed and executed comprehensive digital marketing strategies for clients across multiple verticals.
+- Planned and managed PPC and online advertising programs end-to-end.
+- Led marketing teams, set KPIs, and aligned campaigns with sales and product objectives across multi-channel programs.
+
+Director of Digital Marketing & Advertising — Staffing Robot (Jan 2015 – Feb 2019, Portland, OR)
+- Led growth, brand, and digital strategy for a design/development/marketing firm serving the staffing industry.
+- Spearheaded growth campaigns and tech integration that contributed to acquisition by Advanced Medical.
+
+E-commerce Operations Manager — fawn&forest (Jan 2007 – Jan 2010, Remote)
+
+SELECTED PROJECTS
+- AI Knowledge Assistant — Secure RAG system for rapid document search.
+- Marketing Automation Agent — AI-powered CRM follow-up, lead scoring, reporting automation.
+- Multi-Channel Ad Funnel Stack — Full-funnel build with paid traffic, landing pages, tracking, CRM integration.
+- Identity-Based AI Coaching System — Conversational AI for purpose and identity development.
+
+EDUCATION & CERTIFICATIONS
+- AI / ML Certifications (OpenAI, AWS)
+- Full-Stack Web Development Training
+- Digital Marketing & Analytics Certifications (Google Ads, Meta Blueprint, Google Analytics)
